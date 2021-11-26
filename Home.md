@@ -25,7 +25,7 @@ Use the right-sidebar to
     - Pandas
     - All presented with concrete simple applications on real datasets (e.g. official Italian COVID'19 data by Protezione Civile, or simple application to Yahoo! Finance stock prices, ...)
 
-**Part 2: _We expand and apply our toolset on a case study_** 
+**Part 2: _We complete and apply our toolset on a case study_** 
 - [Breast Cancer Wisconsin (Diagnostic) Data Set](https://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+(Diagnostic)) 
   - When
     - 24/02/2021, 16:00-18:00
