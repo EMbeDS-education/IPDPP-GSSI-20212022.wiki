@@ -61,6 +61,6 @@ The course introduces students to data processing in Python.
 A student who has met the objectives of the course will be able to: 
 - **describe** advanced Python libraries for data processing 
 - **apply** such libraries to medium-complexity problems
-- **describe** and **use** modern graphical programming languages for data analysis
-- **describe** the pipeline of steps/problems common in data analysis tasks
+- **describe** and **use** modern graphical programming languages for data analysis and machine learning
+- **describe** the pipeline of steps/problems common in data analysis and machine learning tasks
 - **communicate** analysis results in a clear and precise manner using popular web-based IDEs
