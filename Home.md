@@ -32,7 +32,7 @@ Use the right-sidebar to
     - 26/02/2021, 16:00-18:00
     - 28/02/2021, 16:00-18:00
   - Topics    
-	- ScikitLearn, Seaborn
+	- Scikit-Learn, Seaborn
 	- Exploratory Data Analysis (data pre-processing, outliers detection, ...)
 	- Dimensionality Reduction (PCA)
 	- Clustering (K-means)
