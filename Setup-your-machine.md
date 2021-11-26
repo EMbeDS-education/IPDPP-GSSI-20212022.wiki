@@ -1,7 +1,8 @@
 This page explains how to install Python and the Jupyter editor on your machine.
 > You don't need any installation if you only use Colab<br/>
 > Used Jupyter notebooks will be made available with suitable links 
-> - [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/notebooks/intro.ipynb)
+
+> [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/notebooks/intro.ipynb)
 
 ## Install Python
 1. Visit the [download page of Python](https://www.python.org/downloads/release/python-3810/)
