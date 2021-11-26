@@ -14,6 +14,16 @@ Use the right-sidebar to
 
 # SYLLABUS INFORMATION
 
+**Course responsibles**: 
+- [Andrea Vandin](https://www.santannapisa.it/en/andrea-vandin) (andrea.vandin@santannapisa.it)
+- [Daniele Licari](https://www.linkedin.com/in/daniele-licari/) (daniele.licari@santannapisa.it)
+ 
+**Language**: English
+
+**Duration**: 
+- 14h, From 17/01/2022 to 31/01/2022 
+
+
 
 **Part 1: _We first build our toolset_**
 - Advanced Libraries for data manipulation/visualization
