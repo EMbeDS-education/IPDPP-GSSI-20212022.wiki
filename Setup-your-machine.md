@@ -1,52 +1,53 @@
-This page explains how to install Python and the Jupyter editor in your machine.
+This page explains how to install Python and the Jupyter editor on your machine.
+> You don't need any installation if you only use Colab<br/>
+> Used Jupyter notebooks will be made available with suitable links 
+> - [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/notebooks/intro.ipynb)
 
 ## Install Python
-1. Visit the [download page of Python](https://www.python.org/downloads/release/python-386/)
-2. Download the version 3.8.X of Python for your machine
+1. Visit the [download page of Python](https://www.python.org/downloads/release/python-3810/)
+2. Download the version 3.8.10 of Python for your machine
 3. Install the downloaded package
     1. If requested, select 'Add Python to PATH'
     2. If requested, disable path length limit
 4. Test your Python installation
    1. Open a terminal (Unix, Mac OS) or command prompt (Windows - just search for cmd)
-   2. Type `python3 --version`. You should get: `Python 3.8.6`
-   3. Otherwise type `python --version`. You should get: `Python 3.8.6`
+   2. Type `python3 --version`. You should get: `Python 3.8.10`
+   3. Otherwise type `python --version`. You should get: `Python 3.8.10`
+      * _NOTE: In the rest of this page we will refer as `python3` to either `python` or `python3` as used in these steps_
    4. Restart your machine
 
-## Install Jupyter
+
+## Install JupyterLab
 1. Open a terminal/command prompt 
 2. Install jupyter typing `python3 -m pip install jupyterlab`
-   * _NOTE: Use either `python3` or `python` according to step 4 above_
-3. [Optional] Update pip if a warning is provided typing `python3 -m pip install --upgrade pip`
-<!--4. [Optional] It is convenient to install ipykernel and to add a new kernel for this course
-   1. `python3 -m pip install ipykernel`
-   2. `python3 -m ipykernel install --user --name=env_IPDPP_GSSI2021`
-   * _NOTE: This will help you maintaining a clean Python installation_-->
-4. [Optional] If you want to improve the usability of the editor, e.g. by adding an automatic Table of Contents, install [node.js](https://nodejs.org/it/download/). In class I will tell you how to enable this functionality
+   * [Optional] Update pip if a warning is provided typing `python3 -m pip install --upgrade pip`
+3. [Optional] It is convenient to install ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation
+   1. Open a terminal/command prompt and move to a directory where you want to store configurations for this course (__not the code__): `cd the/directory/path`
+   3. Create a new virtual environment: `python3 -m venv  env_iproml_2122`
+   4. Then activate it:
+      -	Linux/Mac: `source env_iproml_2122/bin/activate`
+      -	Windows: `env_iproml_2122\Scripts\activate`
+   5. Install ipykernel: `python3 -m pip install ipykernel`
+   6. Install a new kernel `python3 -m ipykernel install --user --name=env_iproml_2122`
+   7. Deactivate the virtual environment:
+      -	Linux/Mac: `deactivate`
+      -	Windows: `env_iproml_2122\Scripts\deactivate.bat` 
 
-### 5.[Optional] Install the Virtual Env and IPyKernel
-It is convenient to install ipykernel and to add a new kernel for this course. This will help you maintaining a clean Python installation
-This will help you maintaining a clean Python installation
-1.	Open a terminal/command prompt
-2.	Go to the project directory typing `cd the/project/directory`
-3.	Inside this folder create a new virtual environment:
-`python -m venv  env_ipdpp_gssi2021`
-4.	Then activate it:
-    -	Unix: `source env_ipdpp_gssi2021/bin/activate`
-    -	Windows: `env_ipdpp_gssi2021\Scripts\activate`
-5.	Now, from inside the environment install ipykernel using pip:
-pip install ipykernel
-6.	And now install a new kernel:
-`ipython kernel install --user --name=env_ipdpp_gssi2021`
-7.	Deactive the virtual environment
-    -	Unix: `source env_ipdpp_gssi2021/bin/deactivate`
-    -	Windows: `env_ipdpp_gssi2021\Scripts\deactivate.bat`
+4. [Optional] Install additional useful jupyter-lab extension
+   1. Install a spell-checker for Markdown cells
+      - `python3 -m pip install jupyter_contrib_nbextensions`
+      - `jupyter contrib nbextension install --user`
+      - `jupyter nbextension enable spellchecker/main`
+   2. Install a debugger (only for jupyter-lab 3 or superior)
+      - `python3 -m pip install xeus-python notebook`
+  
 
-At this point, you can start `jupyter lab`, create a new notebook and select the kernel that lives inside your environment.
-
+At this point, you can start jupyter-lab in __any directory of your choice__, create a new notebook and select the kernel
 
 ## Test your system
 1. Open a terminal/command prompt
 2. Launch jupyter typing `jupyter-lab`
+3. A web browser should open showing something like
 3. A web browser should open showing something like
 ![A screenshot of jupyter](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyterlab.png)
 4. Click on the Python logo with name env_IPDPP_GSSI2021 (or on the one named Python 3)
@@ -74,12 +75,12 @@ In KNIME Analytics Platform, go to File → Install KNIME Extensions. The *KNIME
 
 2. **Find working Python environment used for the Jupyter notebooks**
     - Launch jupyter 
-    - Click on the Python logo with name env_IPDPP_GSSI2021 (or on the one named Python 3)
+    - Click on the Python logo with name env_iproml_2122 (or on the one named Python 3)
     - Next to '[ ]:' type:<br /> 
      `import sys` <br />
      `sys.executable`
 
-![Find Python](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/blob/main/wiki/knime_find_python.png)
+![Find Python](https://github.com/EMbeDS-education/IPDPP-GSSI-20212022/blob/main/wiki/knime_find_python.png)
 
 3. **Configure Python environment**
 In KNIME go to"File→Preferences→KNIME→Python":
@@ -87,4 +88,4 @@ In KNIME go to"File→Preferences→KNIME→Python":
    - select *Manual* as Python environment configuration
    - set the path to Python 3 used for the Jupyter notebooks
 
-![Set Python](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/blob/main/wiki/knime_set_python.png)
+![Set Python](https://github.com/EMbeDS-education/IPDPP-GSSI-20212022/blob/main/wiki/knime_set_python.png)
