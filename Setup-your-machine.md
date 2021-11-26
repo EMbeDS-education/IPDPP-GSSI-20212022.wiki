@@ -59,7 +59,7 @@ At this point, you can start jupyter-lab in __any directory of your choice__, cr
 
 --- 
 ## Install KNIME Analytics Platform
-1. Go to [https://www.knime.com/downloads/download-knime]()
+1. Go to [https://www.knime.com/downloads/download-knime](https://www.knime.com/downloads/download-knime)
 2. Select the KNIME version for your computer:
     * Mac
     * Windows – 32 or 64 bit
