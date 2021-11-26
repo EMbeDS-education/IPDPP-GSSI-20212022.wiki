@@ -6,7 +6,7 @@
 - [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/IPDPP-GSSI-20212022/blob/main/jupyter/jupyterNotebooks/inclass/Part1_NumPy_Pandas.ipynb)
 
 ## Part 2:
-- [BreastCancer 1: Preprocessing and Unsupervised ML](hhttps://github.com/EMbeDS-education/IPDPP-GSSI-20212022/blob/main/jupyter/jupyterNotebooks/Part2_BreastCancer1_Preprocessing_and_Unsupervised_ML.ipynb)
+- [BreastCancer 1: Preprocessing and Unsupervised ML](https://github.com/EMbeDS-education/IPDPP-GSSI-20212022/blob/main/jupyter/jupyterNotebooks/Part2_BreastCancer1_Preprocessing_and_Unsupervised_ML.ipynb)
   - [Modified in class](https://github.com/EMbeDS-education/IPDPP-GSSI-20212022/raw/main/jupyter/jupyterNotebooks/inclass/Part2_BreastCancer1_Preprocessing_and_Unsupervised_ML.ipynb)
 
 - [BreastCancer 2: Supervised ML](https://github.com/EMbeDS-education/IPDPP-GSSI-20212022/blob/main/jupyter/jupyterNotebooks/Part2_BreastCancer2_Supervised_ML.ipynb)
