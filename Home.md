@@ -7,9 +7,6 @@ Use the right-sidebar to
 - access example datasets, 
 - to get the jupyter notebooks used in class.
 
-**Brief course description**
-The course introduces students to data processing in Python. It first builds the necessary toolset by introducing popular Python libraries for data manipulation/visualization (NumPy, Pandas), applied to simple applications. The toolset is then applied to a more complex case study on the classification of benign and malignant breast cancer. The course concludes presenting KNIME, a popular python-integrated workflow-based language for data analysis.
-
 ---
 
 # SYLLABUS INFORMATION
@@ -20,8 +17,13 @@ The course introduces students to data processing in Python. It first builds the
  
 **Language**: English
 
-**Duration**: 
-- 14h, From 17/01/2022 to 31/01/2022 
+**Duration**: 14h, From 17/01/2022 to 31/01/2022 
+
+### Brief course description
+The course introduces students to data processing in Python. 
+- __Part 1__: It first builds the necessary toolset by introducing popular Python libraries for data manipulation/visualization (NumPy, Pandas), applied to simple applications. 
+- __Part 2__: The toolset is then expanded (Scikit-Learn, Seaborn) and applied to a more complex case study on the classification of benign and malignant breast cancer. 
+- __Closing part__: The course concludes by presenting KNIME, a popular python-integrated workflow-based language for data analysis.
 
 
 
@@ -53,3 +55,12 @@ The course introduces students to data processing in Python. It first builds the
 - [KNIME](https://www.knime.com/): a graphical language for complex data analysis tasks
   - When
     - 31/01/2021, 16:00-18:00
+
+
+### Learning objectives
+A student who has met the objectives of the course will be able to: 
+- **describe** advanced Python libraries for data processing 
+- **apply** such libraries to medium-complexity problems
+- **describe** and **use** modern graphical programming languages for data analysis
+- **describe** the pipeline of steps/problems common in data analysis tasks
+- **communicate** analysis results in a clear and precise manner using popular web-based IDEs
