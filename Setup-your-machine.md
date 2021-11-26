@@ -24,15 +24,15 @@ This page explains how to install Python and the Jupyter editor on your machine.
    * [Optional] Update pip if a warning is provided typing `python3 -m pip install --upgrade pip`
 3. [Optional] It is convenient to install ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation
    1. Open a terminal/command prompt and move to a directory where you want to store configurations for this course (__not the code__): `cd the/directory/path`
-   3. Create a new virtual environment: `python3 -m venv  env_iproml_2122`
+   3. Create a new virtual environment: `python3 -m venv  env_ipdpp_2122`
    4. Then activate it:
-      -	Linux/Mac: `source env_iproml_2122/bin/activate`
-      -	Windows: `env_iproml_2122\Scripts\activate`
+      -	Linux/Mac: `source env_ipdpp_2122/bin/activate`
+      -	Windows: `env_ipdpp_2122\Scripts\activate`
    5. Install ipykernel: `python3 -m pip install ipykernel`
-   6. Install a new kernel `python3 -m ipykernel install --user --name=env_iproml_2122`
+   6. Install a new kernel `python3 -m ipykernel install --user --name=env_ipdpp_2122`
    7. Deactivate the virtual environment:
       -	Linux/Mac: `deactivate`
-      -	Windows: `env_iproml_2122\Scripts\deactivate.bat` 
+      -	Windows: `env_ipdpp_2122\Scripts\deactivate.bat` 
 
 4. [Optional] Install additional useful jupyter-lab extension
    1. Install a spell-checker for Markdown cells
@@ -59,7 +59,7 @@ At this point, you can start jupyter-lab in __any directory of your choice__, cr
 
 --- 
 ## Install KNIME Analytics Platform
-1. Go to https://www.knime.com/downloads/download-knime
+1. Go to [https://www.knime.com/downloads/download-knime]()
 2. Select the KNIME version for your computer:
     * Mac
     * Windows – 32 or 64 bit
@@ -76,12 +76,14 @@ In KNIME Analytics Platform, go to File → Install KNIME Extensions. The *KNIME
 
 2. **Find working Python environment used for the Jupyter notebooks**
     - Launch jupyter 
-    - Click on the Python logo with name env_iproml_2122 (or on the one named Python 3)
+    - Click on the Python logo with name env_ipdpp_2122 (or on the one named Python 3)
     - Next to '[ ]:' type:<br /> 
      `import sys` <br />
      `sys.executable`
 
-![Find Python](https://github.com/EMbeDS-education/IPDPP-GSSI-20212022/blob/main/wiki/knime_find_python.png)
+![Find Python](
+https://github.com/EMbeDS-education/IPDPP-GSSI-20212022/raw/main/wiki/knime_find_python.png
+)
 
 3. **Configure Python environment**
 In KNIME go to"File→Preferences→KNIME→Python":
@@ -89,4 +91,4 @@ In KNIME go to"File→Preferences→KNIME→Python":
    - select *Manual* as Python environment configuration
    - set the path to Python 3 used for the Jupyter notebooks
 
-![Set Python](https://github.com/EMbeDS-education/IPDPP-GSSI-20212022/blob/main/wiki/knime_set_python.png)
+![Set Python](https://github.com/EMbeDS-education/IPDPP-GSSI-20212022/raw/main/wiki/knime_set_python.png)
