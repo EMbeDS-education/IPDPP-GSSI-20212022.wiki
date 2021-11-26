@@ -12,7 +12,8 @@ Use the right-sidebar to
 
 ---
 
-# Course structure
+# SYLLABUS INFORMATION
+
 
 **Part 1: _We first build our toolset_**
 - Advanced Libraries for data manipulation/visualization
