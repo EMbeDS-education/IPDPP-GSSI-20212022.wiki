@@ -1,4 +1,4 @@
-This page explains how to install Python and the Jupyter editor on your machine.
+This page explains how to install Python and the JupyterLab editor on your machine.
 > You don't need any installation if you only use Colab<br/>
 > Used Jupyter notebooks will be made available with suitable links 
 >
