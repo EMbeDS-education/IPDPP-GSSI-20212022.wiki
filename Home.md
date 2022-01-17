@@ -41,9 +41,9 @@ The course introduces students to data processing in Python.
 **Part 2: _We complete and apply our toolset on a case study_** 
 - [Breast Cancer Wisconsin (Diagnostic) Data Set](https://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+(Diagnostic)) 
   - When
-    - 24/02/2022, 16:00-18:00
-    - 26/02/2022, 16:00-18:00
-    - 28/02/2022, 16:00-18:00
+    - 24/01/2022, 16:00-18:00
+    - 26/01/2022, 16:00-18:00
+    - 28/01/2022, 16:00-18:00
   - Topics    
 	- Scikit-Learn, Seaborn
 	- Exploratory Data Analysis (data pre-processing, outliers detection, ...)
