@@ -18,4 +18,3 @@
 
 - [BreastCancer 2: Supervised ML](https://github.com/EMbeDS-education/IPDPP-GSSI-20212022/blob/main/jupyter/jupyterNotebooks/Part2_BreastCancer2_Supervised_ML.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/IPDPP-GSSI-20212022/blob/main/jupyter/jupyterNotebooks/Part2_BreastCancer2_Supervised_ML.ipynb)
-  - [Modified in class](https://github.com/EMbeDS-education/IPDPP-GSSI-20212022/raw/main/jupyter/jupyterNotebooks/inclass/Part2_BreastCancer2_Supervised_ML.ipynb)
