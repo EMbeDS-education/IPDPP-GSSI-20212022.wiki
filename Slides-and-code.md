@@ -29,5 +29,5 @@
       - Selected slides from [here](https://www.knime.com/sites/default/files/2021-01/2021-01-slides-l1-ds.pdf)
   - [KNIME Courses](https://www.knime.com/knime-course-material-download-page)
     - [KNIME Overview released on 08/02/2021](https://github.com/EMbeDS-education/IPDPP-GSSI-20212022/raw/main/knime/KNIME_Introduction_20210208.pptx)
-  - [KNIME Workflows used in class](https://github.com/EMbeDS-education/IPDPP-GSSI-20212022/raw/main/knime/IPDPP.knar)
+  - [KNIME Workflows used in class](https://github.com/EMbeDS-education/IPDPP-GSSI-20212022/raw/main/knime/Breast_Cancer_Analysis.knar)
 
